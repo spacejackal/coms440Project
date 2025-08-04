@@ -1,0 +1,13 @@
+"Unexpected error
+                 Student error stream (first 10 lines):
+                 ------------------------------------------------------------
+                 | Myc.java:38: error: cannot find symbol
+                 |         Lexer lexer = null;
+                 |         ^
+                 |   symbol:   class Lexer
+                 |   location: class Myc
+                 | Myc.java:40: error: cannot find symbol
+                 |             lexer = new Lexer(file);
+                 |                         ^
+                 |   symbol:   class Lexer
+                 |   location: class Myc"

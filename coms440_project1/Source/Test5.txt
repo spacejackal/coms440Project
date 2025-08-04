@@ -1,0 +1,12 @@
+
+int main(int a)
+{
+    char yes[7];
+    yes[2] = 'e';
+    float s;
+    s = 5.2;
+    putstring("Hello, world!\n");
+    return 1;
+    putstring("This is dead code\n");
+    return 0;
+}
